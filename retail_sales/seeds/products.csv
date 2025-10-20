@@ -1,0 +1,6 @@
+product_id,product_name,category,price,stock_quantity
+111,Wireless Mouse,Electronics,24.99,120
+112,Mechanical Keyboard,Electronics,79.99,55
+113,Standing Desk,Furniture,699.99,40
+114,LED Monitor 24in,Electronics,139.99,35
+115,Office Chair,Furniture,199.00,60

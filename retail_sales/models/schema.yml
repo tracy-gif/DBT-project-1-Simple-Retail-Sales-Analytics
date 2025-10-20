@@ -1,0 +1,34 @@
+version: 2
+
+models:
+  - name: stage_customers
+    description: "Cleaned customer data from seeds"
+    tests:
+      - not_null:
+          column_name: customer_id
+      - unique:
+          column_name: customer_id
+
+  - name: stage_products
+    description: "Cleaned product data from seeds"
+    tests:
+      - not_null:
+          column_name: product_id
+      - unique:
+          column_name: product_id
+
+  - name: stage_orders
+    description: "Cleaned order data from seeds"
+    tests:
+      - not_null:
+          column_name: order_id
+      - unique:
+          column_name: order_id
+
+  - name: sales_summary
+    description: "Aggregated sales data for reporting"
+    tests:
+      - not_null:
+          column_name: order_id
+      - unique:
+          column_name: order_id
